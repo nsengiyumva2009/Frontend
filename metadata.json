@@ -1,0 +1,6 @@
+{
+  "name": "AutoStay - Luxury Car & House Rental Platform",
+  "description": "Premium booking system for luxury cars, holiday homes, and concierge services with interactive payment gateway and real-time admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
